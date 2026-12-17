@@ -1,0 +1,32 @@
+
+# API keys and environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Private course knowledge base
+ceylon_shield_knowledge_base/
+ceylon_shield_knowledge_base.zip
+
+# Private evaluation and review data
+shieldbot_evaluation_set.csv
+shieldbot_answer_review.csv
+shieldbot_guardrail_review.csv
+ShieldBot_R10_Manual_Scores_*.csv
+
+# Local feedback logs
+shieldbot_feedback_log.csv
+
+# OS files
+.DS_Store
+Thumbs.db
